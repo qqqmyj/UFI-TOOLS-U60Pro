@@ -1,0 +1,25 @@
+# 编译产物(每次构建重新生成)
+/build/
+
+# Claude Code 本地配置/记忆(非项目内容)
+/.claude/
+
+# 混淆构建脚本(本地用, 不公开)
+/win-build-obf.cmd
+
+# 发布说明(每次发版临时编辑, 不入库)
+/release-notes.txt
+
+# 运行期数据/日志
+*.db
+*.sqlite
+*.log
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+*.swp
+
+# 注意: 以下为编译所需, 不要忽略
+#   internal/ttyd/ttyd.aarch64        (//go:embed 嵌入)
+#   internal/webembed/web-page-main/  (//go:embed 嵌入, 由 web-page-main/ 复制而来)
